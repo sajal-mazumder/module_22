@@ -1,0 +1,24 @@
+h1{
+    color: blueviolet;
+}
+p{
+    color: brown;
+}
+
+.main{
+    background: #000;
+}
+.font{
+    font-style: italic;
+}
+.round{
+    border-radius: 20px;
+}
+
+/* cssInJs */
+.mainJs{
+    background-color: aquamarine;
+    margin-bottom: 10px;
+    padding: 20px;
+    border-radius: 10px;
+}
